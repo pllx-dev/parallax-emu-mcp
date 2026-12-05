@@ -1,10 +1,9 @@
-<p align="center">
-
 > **Parallax EMU fork.** This is Straps' [eqemu-mcp-server](https://github.com/straps-eq/eqemu-mcp-server), forked for
 > [Parallax EMU](https://pllx.dev). All credit for the base server and its tools goes to Straps; it stays under the
 > original MIT licence and copyright. Parallax EMU additions will live in their own module and be marked as ours.
 > Improvements that help every EQEmu server are offered back upstream.
 
+<p align="center">
   <img src="https://img.shields.io/badge/version-0.5.0-blue" alt="Version">
   <img src="https://img.shields.io/badge/python-3.10+-green" alt="Python">
   <img src="https://img.shields.io/badge/license-MIT-orange" alt="License">
